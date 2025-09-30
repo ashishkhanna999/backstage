@@ -2,7 +2,7 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: backstage
-  description: Backstage repository for Github Repo
+  description: GITHUB repo for BackStage
   annotations:
     github.com/project-slug: ashishkhanna999/backstage
 spec:
